@@ -1,0 +1,37 @@
+const mensaje = `Hoy es San Valentín, y aunque la distancia nos separe físicamente, quiero que sientas lo cerca que estás de mi corazón.
+No hay kilómetros suficientes que puedan disminuir lo que siento por ti.
+
+Al contrario, cada día lejos me confirma lo fuerte y real que es nuestro amor.
+
+Brandon, mi Pollito...
+Extraño tus abrazos, tus besos y la forma en que me haces sonreír incluso en los días más difíciles.
+Extraño nuestras conversaciones interminables y la manera en que, aun desde lejos, logras hacerme sentir protegida y amada.
+
+A veces la distancia pesa, no te voy a mentir.
+Pero también me ha enseñado algo muy valioso: cuando el amor es verdadero, no entiende de fronteras ni de tiempo.
+Y lo nuestro es así… paciente, fuerte y lleno de esperanza.
+
+Gracias por elegirme cada día, incluso en la distancia.
+Estoy contando los días para volver a verte y abrazarte fuerte.
+
+Hasta entonces guarda esto:
+te amo más de lo que las palabras pueden explicar,
+más de lo que la distancia puede separar
+y más de lo que el tiempo puede cambiar.
+
+Feliz San Valentín, mi vida 💖`;
+
+let i = 0;
+function escribir(){
+    if(i < mensaje.length){
+        document.getElementById("texto").innerHTML += mensaje.charAt(i);
+        i++;
+        setTimeout(escribir,35);
+    }
+}
+
+function mostrarSorpresa(){
+    document.getElementById("sorpresa").style.display="block";
+}
+
+escribir();

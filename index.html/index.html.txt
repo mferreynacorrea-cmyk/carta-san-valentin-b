@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Brandon ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="corazones"></div>
+
+<div class="contenedor">
+    <h1>Para ti, Brandon 🐥❤️</h1>
+    <h3>Mi Pollito</h3>
+    <p class="tiempo">5 años y 1 mes juntos</p>
+
+    <p id="texto"></p>
+
+    <button onclick="mostrarSorpresa()">Abrir mi corazón 💌</button>
+
+    <div id="sorpresa" class="oculto">
+        <h2>Feliz San Valentín 💖</h2>
+        <p>Siempre tú. Siempre nosotros.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
